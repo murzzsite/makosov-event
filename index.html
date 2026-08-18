@@ -1,0 +1,392 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Егор Макосов — ведущий вечеринок «По кайфу»</title>
+<meta name="description" content="Ведущий Егор Макосов. Свадьбы, юбилеи, корпоративы — драйв, юмор и эпатаж. Три формата ведения, авторские интерактивы, скидка 20% в будни.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@500;600;700;800&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header class="header" id="header">
+  <div class="container header__inner">
+    <a href="#" class="logo">Макосов<span class="logo__suffix">event</span></a>
+    <nav class="nav" id="nav">
+      <a href="#about">Обо мне</a>
+      <a href="#formats">Форматы</a>
+      <a href="#services">Услуги</a>
+      <a href="#price">Прайс</a>
+      <a href="#process">Процесс</a>
+      <a href="#reviews">Отзывы</a>
+      <a href="#faq">FAQ</a>
+      <a href="#contacts">Контакты</a>
+    </nav>
+    <div class="header__actions">
+      <a href="tel:+79833188100" class="header__phone">+7 983 318-81-00</a>
+      <a href="#leadForm" class="btn btn--primary">Записаться</a>
+      <button class="burger" id="burger" aria-label="Меню">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main>
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="container hero__inner">
+      <div class="hero__content">
+        <p class="eyebrow">Ведущий вечеринок формата «По кайфу»</p>
+        <h1>Юмор, драйв и живые эмоции — <span class="accent">объединяю гостей</span> и делаю вечер, о котором говорят</h1>
+        <p class="hero__lead">Привет! Я Егор. Провожу свадьбы, юбилеи и корпоративы без скучных тостов и заезженных конкурсов — по-настоящему, громко и от души.</p>
+        <div class="hero__cta">
+          <a href="#leadForm" class="btn btn--primary btn--lg">Бесплатная консультация</a>
+          <a href="#formats" class="btn btn--ghost btn--lg">Смотреть форматы</a>
+        </div>
+      </div>
+      <div class="hero__card">
+        <div class="hero__card-badge">Бесплатно</div>
+        <h3>Консультация + точный расчёт</h3>
+        <p>Обсудим гостей, площадку и вайб праздника — и за 15 минут посчитаю стоимость именно вашего вечера.</p>
+        <ul class="hero__card-list">
+          <li>3 формата ведения на выбор</li>
+          <li>Диджей и аппаратура уже включены</li>
+          <li>−20% по будням</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT / VALUES -->
+  <section class="section" id="about">
+    <div class="container">
+      <p class="section__eyebrow">Обо мне</p>
+      <h2 class="section__title">Три ценности, на которых держится каждый праздник</h2>
+      <p class="section__lead">Праздник — это пространство свободы, где можно всё. Моя миссия — создавать масштабные вечеринки на основе смелых творческих предложений.</p>
+      <div class="grid grid--3">
+        <div class="adv">
+          <div class="adv__icon">
+            <svg viewBox="0 0 24 24" fill="none"><path d="M12 21s-7.5-4.6-10-9.3C.4 8.1 2 4 6 4c2.2 0 3.7 1.2 4.8 2.8L12 8.2l1.2-1.4C14.3 5.2 15.8 4 18 4c4 0 5.6 4.1 4 7.7C19.5 16.4 12 21 12 21z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg>
+          </div>
+          <h3>Любовь</h3>
+          <p>Без неё событие — просто дата в календаре. Вкладываюсь в каждую пару и компанию так, будто праздную вместе с ними.</p>
+        </div>
+        <div class="adv">
+          <div class="adv__icon">
+            <svg viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="9" stroke="currentColor" stroke-width="1.6"/><path d="M8 14s1.5 2 4 2 4-2 4-2M9 9h.01M15 9h.01" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+          </div>
+          <h3>Юмор</h3>
+          <p>Объединяю людей смехом, а не скучными конкурсами «принеси предмет из сумки». Даже те, кто обычно в уголке — отрываются по полной.</p>
+        </div>
+        <div class="adv">
+          <div class="adv__icon">
+            <svg viewBox="0 0 24 24" fill="none"><path d="M13 2 3 14h7l-1 8 11-14h-7l1-6Z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg>
+          </div>
+          <h3>Эпатаж</h3>
+          <p>Разрываю шаблон ожидания. Не боюсь быть громким, ярким и неожиданным — именно эта избыточность создаёт магию шоу.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FORMATS -->
+  <section class="section section--tint" id="formats">
+    <div class="container">
+      <p class="section__eyebrow">Три формата</p>
+      <h2 class="section__title">Выбирайте формат, который попадёт в точку</h2>
+      <p class="section__lead">Подстраиваюсь под аудиторию и настроение — от деликатной классики до полного отсутствия правил.</p>
+      <div class="grid grid--3">
+        <div class="service">
+          <div class="service__tag">Лайт</div>
+          <h3>Классика</h3>
+          <p>Лёгкий, живой, событийный формат. Цензурно и по-доброму — подходит для любой аудитории, включая старшее поколение и детей.</p>
+        </div>
+        <div class="service service--highlight">
+          <div class="service__tag">Медиум</div>
+          <h3>18+</h3>
+          <p>Неформально. Уместный мат, стёб, шутки «на грани» — для компании, которая любит смеяться без фильтров.</p>
+        </div>
+        <div class="service">
+          <div class="service__tag">Хард</div>
+          <h3>Авторский «По кайфу»</h3>
+          <p>Без правил. Придумываю и создаю концепцию с нуля вместе с вами: чёрный юмор, смелые ходы, максимум эмоций.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SERVICES / CONCEPTS -->
+  <section class="section" id="services">
+    <div class="container">
+      <p class="section__eyebrow">Уникальные концепции</p>
+      <h2 class="section__title">Не как у всех: идеи, которые запоминаются</h2>
+      <p class="section__lead">Готовлю программу в формате «штурма» — соединяем два творческих мышления и придумываем то, чего гости точно не ждут.</p>
+      <div class="grid grid--3">
+        <div class="srv">
+          <h3>Свадьба-рейв</h3>
+          <p>Современный формат для пары, которая хочет вечеринку, а не церемонию по методичке.</p>
+          <span class="srv__price">от 70 000 ₽</span>
+        </div>
+        <div class="srv">
+          <h3>Корпоратив 18+</h3>
+          <p>Закрытый формат для команды, которая умеет отдыхать так же круто, как работать.</p>
+          <span class="srv__price">от 70 000 ₽</span>
+        </div>
+        <div class="srv">
+          <h3>Экстрим-челленджи</h3>
+          <p>Шокеры, мышеловки, тараканы — для гостей, готовых выйти из зоны комфорта на камеру.</p>
+          <span class="srv__price">от 70 000 ₽</span>
+        </div>
+        <div class="srv">
+          <h3>Кулинарное шоу «Голодные игры»</h3>
+          <p>Гастрономический интерактив-соревнование в центре вечера вместо привычного банкета.</p>
+          <span class="srv__price">от 70 000 ₽</span>
+        </div>
+        <div class="srv">
+          <h3>Детский хоррор-квест</h3>
+          <p>Квест с актёрами на территории заброшенной деревни — авторская постановка под запрос.</p>
+          <span class="srv__price">по запросу</span>
+        </div>
+        <div class="srv">
+          <h3>«Норм или стрём 2.0»</h3>
+          <p>Гости мгновенно оценивают жизненные ситуации — короткие обсуждения, живые реакции, лёгкая провокация без неловкости.</p>
+          <span class="srv__price">входит в программу</span>
+        </div>
+      </div>
+      <div class="callout">
+        <div class="callout__icon">
+          <svg viewBox="0 0 24 24" fill="none"><path d="M4 4h13l3 4-10 13L4 8Z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><path d="M4 8h16M9 4l1.5 4M15 4l-1.5 4" stroke="currentColor" stroke-width="1.6"/></svg>
+        </div>
+        <div>
+          <h3>Интервью с гостями</h3>
+          <p>Снимаем короткие интервью прямо на вечере, монтируем ролик пока идёт праздник — и в финале смотрим его все вместе. Мемы, юмор, импровизация и немного души. При раннем бронировании — в подарок.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PRICE -->
+  <section class="section section--tint" id="price">
+    <div class="container">
+      <p class="section__eyebrow">Стоимость</p>
+      <h2 class="section__title">Прозрачный прайс без скрытых доплат</h2>
+      <div class="grid grid--2 packages">
+        <div class="package">
+          <h3>Базовый минимум</h3>
+          <div class="package__price">70 000 ₽</div>
+          <ul class="package__list">
+            <li>Ведущий (до 6 часов)</li>
+            <li>Диджей (до 6 часов)</li>
+            <li>Разработка персональных интерактивов и сценарного плана</li>
+            <li>2 встречи-консультации</li>
+            <li>Комплект звука и света для дискотек (40–50 человек)</li>
+            <li>Встреча гостей (велком) и ведение дискотеки</li>
+          </ul>
+          <a href="#leadForm" class="btn btn--ghost btn--full">Выбрать пакет</a>
+        </div>
+        <div class="package package--highlight">
+          <div class="package__badge">Топ выбор</div>
+          <h3>Роскошный максимум</h3>
+          <div class="package__price">95 000 ₽</div>
+          <ul class="package__list">
+            <li>Всё из пакета «Базовый минимум»</li>
+            <li>Помощь в организации</li>
+            <li>Видеограф / фотограф / контентмейкер</li>
+            <li>Координатор мероприятия</li>
+          </ul>
+          <a href="#leadForm" class="btn btn--primary btn--full">Выбрать пакет</a>
+        </div>
+      </div>
+
+      <div class="price-table">
+        <div class="price-table__row price-table__row--head">
+          <span>Услуга</span><span>Стоимость</span>
+        </div>
+        <div class="price-table__row"><span>Доп. час: ведущий + топ DJ + аппаратура</span><span>15 000 ₽/час</span></div>
+        <div class="price-table__row"><span>Ведущий + DJ + аппаратура (без топ-диджея)</span><span>по запросу</span></div>
+        <div class="price-table__row"><span>Консультация по организации мероприятия</span><span>5 000 ₽</span></div>
+        <div class="price-table__row"><span>Сценарий, конкурсы, идеи и материалы</span><span>от 2 000 ₽</span></div>
+        <div class="price-table__row"><span>Съёмка контента (видео/фото)</span><span>входит в «Роскошный максимум»</span></div>
+        <div class="price-table__row price-table__row--accent"><span>Скидка на мероприятия в будние дни</span><span>−20%</span></div>
+      </div>
+      <p class="price-note">Транспорт и налоги уже включены в стоимость. Есть варианты оптимизации бюджета — до 20%.</p>
+    </div>
+  </section>
+
+  <!-- PROCESS -->
+  <section class="section" id="process">
+    <div class="container">
+      <p class="section__eyebrow">Как проходит подготовка</p>
+      <h2 class="section__title">От знакомства до финального танца</h2>
+      <div class="grid grid--5 steps">
+        <div class="step">
+          <div class="step__num">1</div>
+          <h3>Консультация</h3>
+          <p>Обсуждаем формат, гостей, площадку и вайб праздника.</p>
+        </div>
+        <div class="step">
+          <div class="step__num">2</div>
+          <h3>Штурм идей</h3>
+          <p>Соединяем два творческих мышления и собираем концепцию под вас.</p>
+        </div>
+        <div class="step">
+          <div class="step__num">3</div>
+          <h3>Сценарий и тайминг</h3>
+          <p>Прописываю точки эмоций, активности и согласовываю все детали.</p>
+        </div>
+        <div class="step">
+          <div class="step__num">4</div>
+          <h3>Проведение</h3>
+          <p>Контролирую тайминг, работаю с DJ и подрядчиками, веду шоу.</p>
+        </div>
+        <div class="step">
+          <div class="step__num">5</div>
+          <h3>Финал</h3>
+          <p>Общее воспоминание — от интервью с гостями до последнего трека.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- REVIEWS -->
+  <section class="section section--tint" id="reviews">
+    <div class="container">
+      <p class="section__eyebrow">Отзывы</p>
+      <h2 class="section__title">Что говорят те, кто уже отмечал со мной</h2>
+      <div class="grid grid--3">
+        <div class="review">
+          <p>«Никаких скучных тостов и тягомотины — только драйв, конкурсы и безудержное веселье. Все были в теме, никто не филонил! Егор всех раскачал, что даже те, кто обычно в уголке сидит, отрывались по полной. Шутки — огонь, энергетика — бомба!»</p>
+          <span class="review__date">Юбилей, 30 лет · 09.10.2025</span>
+        </div>
+        <div class="review">
+          <p>«Ведущий Егор оказался очень доброжелательным, энергичным и творческим. Его конкурсы и активности были продуманными, весёлыми и вовлекали всех гостей: скучать не пришлось! Динамика, музыка, юмор — всё на месте.»</p>
+          <span class="review__date">Юбилей · 19.05.2025</span>
+        </div>
+        <div class="review">
+          <p>«Задание было непростое — приготовиться к ведению свадьбы за 2 дня. Егор с командой героически справились со всеми невзгодами, которые доставила нам площадка. Атмосфера праздника была весёлой, увлекательной, но не перегруженной.»</p>
+          <span class="review__date">Свадьба · 03.08.2025</span>
+        </div>
+        <div class="review">
+          <p>«Срочно нужен был ведущий — быстро списались, быстро договорились, всё обсудили, и за сутки Егор подготовил нам программу. Хотя у нас не типичная компания и люди своеобразные — нашёл ко всем подход! Было весело и интересно всем.»</p>
+          <span class="review__date">День рождения компании · 14.08.2025</span>
+        </div>
+        <div class="review">
+          <p>«Хотели свадьбу в современном формате с большим уклоном на молодое поколение — всё прошло на одном дыхании, было и весело, и трогательно. Хоть поначалу не планировали участвовать в конкурсах — с женихом участвовали во всех.»</p>
+          <span class="review__date">Свадьба · 01.09.2025</span>
+        </div>
+        <div class="review review--cta">
+          <h3>Ваш отзыв здесь?</h3>
+          <p>Оставьте заявку — обсудим ваш праздник и рассчитаем стоимость за 15 минут.</p>
+          <a href="#leadForm" class="btn btn--primary">Оставить заявку</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="section" id="faq">
+    <div class="container">
+      <p class="section__eyebrow">FAQ</p>
+      <h2 class="section__title">Частые вопросы</h2>
+      <div class="faq">
+        <details class="faq__item">
+          <summary>Как выбрать формат ведения?</summary>
+          <p>На консультации обсудим состав гостей и их чувство юмора. Если сомневаетесь — начните с «Медиум», формат всегда можно скорректировать под аудиторию прямо в подготовке.</p>
+        </details>
+        <details class="faq__item">
+          <summary>Диджей и аппаратура точно входят в стоимость?</summary>
+          <p>Да, в оба пакета уже включён диджей, комплект звука и света на 40–50 человек. Если площадка больше или без высоких потолков — обсудим доп. аппаратуру отдельно.</p>
+        </details>
+        <details class="faq__item">
+          <summary>Что если мероприятие длится дольше 6 часов?</summary>
+          <p>Доп. час работы ведущего, топ DJ и аппаратуры — 15 000 ₽/час. Обсудим тайминг заранее, чтобы не было сюрпризов.</p>
+        </details>
+        <details class="faq__item">
+          <summary>Как получить скидку 20%?</summary>
+          <p>Скидка действует на мероприятия в будние дни (понедельник — четверг). Дополнительно есть варианты оптимизации бюджета — расскажу на консультации.</p>
+        </details>
+        <details class="faq__item">
+          <summary>Можно заказать только сценарий, без ведущего?</summary>
+          <p>Да. Написание сценария, идей, конкурсов и материалов — отдельная услуга от 2 000 ₽, без обязательного заказа ведения.</p>
+        </details>
+        <details class="faq__item">
+          <summary>Как проходит подготовка к празднику?</summary>
+          <p>В формате «штурма»: встречаемся, обсуждаем ваш вайб и соединяем два творческих мышления, чтобы собрать программу, которой ни у кого больше не будет.</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- FORM + CONTACTS -->
+  <section class="section section--tint" id="contacts">
+    <div class="container">
+      <div class="contact-grid">
+        <div class="form-wrap">
+          <p class="section__eyebrow">Заявка</p>
+          <h2 class="section__title">Бесплатная консультация и расчёт стоимости</h2>
+          <p class="section__lead">Напишите пару слов о вашем празднике — перезвоню и предложу формат, который попадёт в точку.</p>
+          <form id="leadForm" class="form">
+            <input type="text" name="_gotcha" style="display:none" tabindex="-1" autocomplete="off">
+            <div class="form__row">
+              <label>Имя
+                <input type="text" name="name" required placeholder="Как к вам обращаться">
+              </label>
+              <label>Телефон
+                <input type="tel" name="phone" required placeholder="+7 (___) ___-__-__">
+              </label>
+            </div>
+            <label>Тип мероприятия
+              <input type="text" name="event_type" placeholder="Свадьба, юбилей, корпоратив...">
+            </label>
+            <label>Комментарий
+              <textarea name="comment" rows="3" placeholder="Дата, количество гостей, пожелания"></textarea>
+            </label>
+            <button type="submit" class="btn btn--primary btn--full">Отправить заявку</button>
+          </form>
+        </div>
+
+        <div class="contact-cards">
+          <div class="contact-card">
+            <h3>Телефон</h3>
+            <a href="tel:+79833188100">+7 983 318-81-00</a>
+          </div>
+          <div class="contact-card">
+            <h3>Email</h3>
+            <a href="mailto:Makosov.egor@mail.ru">Makosov.egor@mail.ru</a>
+          </div>
+          <div class="contact-card">
+            <h3>Соцсети</h3>
+            <a href="https://vk.com/makos_event" target="_blank" rel="noopener">VK: makos_event</a>
+            <a href="https://instagram.com/makos_event" target="_blank" rel="noopener">Instagram: makos_event</a>
+            <a href="https://t.me/makos_event" target="_blank" rel="noopener">Telegram: makos_event</a>
+          </div>
+          <div class="contact-card">
+            <h3>Сайт-визитка</h3>
+            <a href="https://makosov.ru" target="_blank" rel="noopener">makosov.ru</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="footer">
+  <div class="container footer__inner">
+    <a href="#" class="logo logo--footer">Макосов<span class="logo__suffix">event</span></a>
+    <p>© <span id="year"></span> Егор Макосов. Ведущий вечеринок формата «По кайфу».</p>
+  </div>
+</footer>
+
+<a class="fab" href="https://t.me/makos_event" target="_blank" rel="noopener" aria-label="Написать в Telegram">
+  <svg viewBox="0 0 24 24" fill="none"><path d="M21 4 3 11l6 2.2M21 4l-3.2 16L9 13m12-9-9.5 8.3M9 13v6l3.2-3.6" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round"/></svg>
+</a>
+
+<script src="script.js"></script>
+</body>
+</html>
