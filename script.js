@@ -24,6 +24,21 @@
     nav.classList.remove('is-open');
   }));
 
+  // Carousel
+  const track = document.getElementById('carouselTrack');
+  const prevBtn = document.getElementById('carouselPrev');
+  const nextBtn = document.getElementById('carouselNext');
+  if (track && prevBtn && nextBtn) {
+    const scrollBySlide = dir => {
+      const slide = track.querySelector('.carousel__slide');
+      const gap = 20;
+      const amount = (slide ? slide.offsetWidth : 320) + gap;
+      track.scrollBy({ left: dir * amount, behavior: 'smooth' });
+    };
+    prevBtn.addEventListener('click', () => scrollBySlide(-1));
+    nextBtn.addEventListener('click', () => scrollBySlide(1));
+  }
+
   // Phone mask
   document.querySelectorAll('input[type="tel"]').forEach(input => {
     input.addEventListener('input', e => {
