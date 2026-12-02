@@ -65,6 +65,7 @@
     const fd = new FormData(form);
     const payload = {};
     fd.forEach((v, k) => { payload[k] = v; });
+    delete payload.consent;
 
     if (payload._gotcha) return;
 
@@ -115,4 +116,20 @@
     entries.forEach(e => { if (e.isIntersecting) { e.target.classList.add('is-visible'); io.unobserve(e.target); } });
   }, { threshold: 0.12, rootMargin: '0px 0px -40px 0px' });
   targets.forEach(el => io.observe(el));
+})();
+
+// ===== COOKIE-ПЛАШКА =====
+(function () {
+  var KEY = 'makosov_cookie_ok';
+  try { if (localStorage.getItem(KEY)) return; } catch (e) {}
+  var bar = document.createElement('div');
+  bar.className = 'cookie';
+  bar.setAttribute('role', 'dialog');
+  bar.setAttribute('aria-label', 'Использование cookie');
+  bar.innerHTML = '<p>Сайт использует файлы cookie, чтобы работать корректно и запоминать ваш выбор. Продолжая пользоваться сайтом, вы соглашаетесь с этим. Подробнее в <a href="privacy.html#cookie">политике конфиденциальности</a>.</p><button type="button" class="btn btn--primary btn--small">Понятно</button>';
+  document.body.appendChild(bar);
+  bar.querySelector('button').addEventListener('click', function () {
+    try { localStorage.setItem(KEY, '1'); } catch (e) {}
+    if (bar.parentNode) bar.parentNode.removeChild(bar);
+  });
 })();
